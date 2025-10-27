@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Cube Viewer</title>
+</head>
+<body>
+    <canvas id="gl-canvas" width="512" height="512"></canvas>
+    
+    <!-- Sliders for interactive controls -->
+    <div>
+        Depth: 0.1
+        <input id="depthSlider" type="range" min="0.05" max="10" step="0.1" value="7" />
+        10
+    </div>
+    <div>
+        Radius: .1
+        <input id="radiusSlider" type="range" min=".1" max="3" step="0.1" value="0.8" />
+        3
+    </div>
+    
+    <!-- Including the gl-matrix.js library and main WebGL script -->
+    <script src="../scripts/gl-matrix.js"></script>
+    <script src="../scripts/app.js"></script>
+</body>
+</html>

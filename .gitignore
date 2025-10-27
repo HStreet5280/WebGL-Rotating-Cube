@@ -1,0 +1,27 @@
+
+---
+
+### ⚙️ **.gitignore**
+
+```gitignore
+# OS and IDE files
+.DS_Store
+Thumbs.db
+
+# Node or dependency folders (if added later)
+node_modules/
+
+# Build and cache
+dist/
+out/
+*.log
+
+# Temporary or personal files
+*.tmp
+*.swp
+*.bak
+*.idea/
+.vscode/
+
+# System files
+__MACOSX/
